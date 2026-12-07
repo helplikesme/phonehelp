@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Phone Helper</string>
+    <string name="shield_service_label">Phone Helper Notification Shield</string>
+    <string name="tile_label">Quiet Shield</string>
+</resources>
